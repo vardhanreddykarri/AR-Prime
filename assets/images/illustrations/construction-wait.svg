@@ -1,0 +1,25 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration representing a delayed, unfinished self-construction">
+  <rect width="400" height="300" fill="#FBF7F0"/>
+  <circle cx="330" cy="55" r="24" fill="#E0C265"/>
+  <rect x="0" y="250" width="400" height="50" fill="#2F4F32" opacity="0.2"/>
+  <g fill="#A32227" opacity="0.85">
+    <rect x="120" y="190" width="60" height="60"/>
+    <rect x="180" y="150" width="60" height="100"/>
+    <rect x="240" y="210" width="50" height="40"/>
+  </g>
+  <g stroke="#7B1113" stroke-width="4" fill="none" stroke-dasharray="6,6">
+    <rect x="120" y="150" width="120" height="100"/>
+  </g>
+  <line x1="150" y1="120" x2="150" y2="250" stroke="#1C1917" stroke-width="6"/>
+  <line x1="150" y1="120" x2="230" y2="120" stroke="#1C1917" stroke-width="6"/>
+  <line x1="225" y1="120" x2="225" y2="160" stroke="#1C1917" stroke-width="4"/>
+  <g stroke="#7B1113" stroke-width="3">
+    <line x1="150" y1="150" x2="120" y2="130"/>
+    <line x1="150" y1="150" x2="150" y2="115"/>
+  </g>
+  <g transform="translate(320,180)">
+    <circle cx="0" cy="0" r="34" fill="none" stroke="#C9A227" stroke-width="5"/>
+    <line x1="0" y1="0" x2="0" y2="-20" stroke="#7B1113" stroke-width="4" stroke-linecap="round"/>
+    <line x1="0" y1="0" x2="14" y2="8" stroke="#7B1113" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

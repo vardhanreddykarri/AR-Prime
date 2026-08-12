@@ -1,0 +1,20 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a landscaped park and walking path">
+  <rect width="400" height="300" fill="#FBF7F0"/>
+  <circle cx="70" cy="55" r="28" fill="#E0C265"/>
+  <path d="M0,190 Q120,150 240,185 T400,175 V300 H0 Z" fill="#2F4F32" opacity="0.5"/>
+  <path d="M0,230 Q150,200 300,225 T400,220 V300 H0 Z" fill="#2F4F32" opacity="0.3"/>
+  <path d="M20,300 Q120,220 220,280 T400,260" fill="none" stroke="#B85C38" stroke-width="14" opacity="0.55"/>
+  <g>
+    <rect x="120" y="150" width="10" height="45" fill="#B85C38"/>
+    <circle cx="125" cy="135" r="30" fill="#2F4F32"/>
+    <rect x="280" y="160" width="9" height="40" fill="#B85C38"/>
+    <circle cx="284" cy="145" r="26" fill="#2F4F32"/>
+    <rect x="330" y="150" width="10" height="48" fill="#B85C38"/>
+    <circle cx="335" cy="132" r="32" fill="#2F4F32"/>
+  </g>
+  <g stroke="#7B1113" stroke-width="4" fill="none">
+    <line x1="200" y1="225" x2="200" y2="255"/>
+    <line x1="170" y1="240" x2="230" y2="240"/>
+    <line x1="170" y1="255" x2="230" y2="255"/>
+  </g>
+</svg>

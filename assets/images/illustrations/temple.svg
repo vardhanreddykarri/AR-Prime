@@ -1,0 +1,26 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of the community temple">
+  <rect width="400" height="300" fill="#FBF7F0"/>
+  <circle cx="330" cy="60" r="26" fill="#E0C265"/>
+  <rect x="0" y="250" width="400" height="50" fill="#2F4F32" opacity="0.2"/>
+  <g fill="#7B1113">
+    <polygon points="200,40 220,80 180,80"/>
+    <polygon points="200,65 230,105 170,105"/>
+    <polygon points="200,90 245,135 155,135"/>
+    <rect x="160" y="135" width="80" height="90"/>
+  </g>
+  <polygon points="196,40 200,20 204,40" fill="#C9A227"/>
+  <circle cx="200" cy="18" r="5" fill="#C9A227"/>
+  <rect x="185" y="180" width="30" height="45" fill="#FBF7F0"/>
+  <path d="M185,180 Q200,160 215,180" fill="#A32227"/>
+  <g fill="#E0C265">
+    <rect x="150" y="150" width="16" height="16"/>
+    <rect x="234" y="150" width="16" height="16"/>
+  </g>
+  <g fill="#C9A227">
+    <circle cx="130" cy="220" r="6"/>
+    <circle cx="150" cy="230" r="6"/>
+    <circle cx="250" cy="230" r="6"/>
+    <circle cx="270" cy="220" r="6"/>
+  </g>
+  <rect x="120" y="225" width="160" height="12" fill="#B85C38" opacity="0.5"/>
+</svg>

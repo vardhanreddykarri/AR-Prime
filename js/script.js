@@ -82,6 +82,7 @@
     var lightbox = document.getElementById('lightbox');
     if (!galleryItems.length || !lightbox) return;
 
+    var lightboxContent = document.getElementById('lightbox-content');
     var lightboxCaption = document.getElementById('lightbox-caption');
     var lightboxClose = document.getElementById('lightbox-close');
     var lightboxPrev = document.getElementById('lightbox-prev');
@@ -90,7 +91,12 @@
 
     function showImage(index) {
       currentIndex = (index + galleryItems.length) % galleryItems.length;
-      lightboxCaption.textContent = galleryItems[currentIndex].dataset.caption || 'Image';
+      var item = galleryItems[currentIndex];
+      lightboxCaption.textContent = item.dataset.caption || 'Image';
+      if (lightboxContent) {
+        var pbClass = Array.prototype.find.call(item.classList, function (c) { return c.indexOf('pb-') === 0; });
+        lightboxContent.className = 'lightbox-content placeholder-block' + (pbClass ? ' ' + pbClass : '');
+      }
     }
     function openLightbox(index) {
       showImage(index);

@@ -83,12 +83,33 @@ p { color: var(--charcoal); }
 .btn-full { width: 100%; }
 
 .placeholder-block {
-  background: repeating-linear-gradient(135deg, var(--maroon-deep), var(--maroon-deep) 12px, var(--maroon-mid) 12px, var(--maroon-mid) 24px);
-  color: #fff; display: flex; align-items: center; justify-content: center;
-  text-align: center; font-size: 0.85rem; padding: 12px;
+  position: relative; overflow: hidden;
+  background-color: var(--color-bg-alt);
+  background-size: cover; background-position: center; background-repeat: no-repeat;
 }
-.placeholder-block small { display: block; opacity: 0.8; font-size: 0.72rem; margin-top: 6px; }
-.placeholder-block .tag { display: block; font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 4px; }
+
+/* Illustration set — hand-drawn, on-brand SVGs standing in for real photos.
+   Swap the background-image url on the matching class below once real
+   photography/video stills are ready; no HTML changes needed to do so. */
+.pb-hero { background-image: url('../assets/images/illustrations/hero-community.svg'); }
+.pb-entrance { background-image: url('../assets/images/illustrations/entrance-arch.svg'); }
+.pb-villa { background-image: url('../assets/images/illustrations/villa-exterior.svg'); }
+.pb-floorplan { background-image: url('../assets/images/illustrations/floorplan.svg'); }
+.pb-pool { background-image: url('../assets/images/illustrations/pool-clubhouse.svg'); }
+.pb-play { background-image: url('../assets/images/illustrations/childrens-play.svg'); }
+.pb-temple { background-image: url('../assets/images/illustrations/temple.svg'); }
+.pb-garden { background-image: url('../assets/images/illustrations/garden-park.svg'); }
+.pb-sports { background-image: url('../assets/images/illustrations/sports.svg'); }
+.pb-water { background-image: url('../assets/images/illustrations/water-tap.svg'); }
+.pb-security { background-image: url('../assets/images/illustrations/security-gate.svg'); }
+.pb-construction { background-image: url('../assets/images/illustrations/construction-wait.svg'); }
+.pb-founder { background-image: url('../assets/images/illustrations/founder-portrait.svg'); background-position: top center; }
+.pb-masterplan { background-image: url('../assets/images/illustrations/master-plan-layout.svg'); }
+.pb-office { background-image: url('../assets/images/illustrations/site-office.svg'); }
+.pb-photo { background-image: url('../assets/images/illustrations/photo-needed.svg'); }
+
+/* Illustrations show on their own, no caption/tag text overlaid on top */
+.placeholder-block > span { display: none; }
 
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
 .reveal.visible { opacity: 1; transform: translateY(0); }

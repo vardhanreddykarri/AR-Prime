@@ -1,0 +1,13 @@
+<svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder portrait silhouette of the founder">
+  <rect width="300" height="400" fill="#FBF7F0"/>
+  <rect x="14" y="14" width="272" height="372" fill="none" stroke="#C9A227" stroke-width="2"/>
+  <g transform="translate(0,4)">
+    <path d="M60,400 Q60,300 100,270 Q75,250 75,205 Q75,150 150,150 Q225,150 225,205 Q225,250 200,270 Q240,300 240,400 Z" fill="#7B1113"/>
+    <circle cx="150" cy="185" r="62" fill="#7B1113"/>
+    <path d="M90,175 Q150,120 210,175 Q210,150 150,140 Q90,150 90,175 Z" fill="#A32227"/>
+    <path d="M120,260 Q150,275 180,260 L180,285 Q150,300 120,285 Z" fill="#C9A227"/>
+  </g>
+  <g transform="translate(150,60)">
+    <polygon points="0,-14 6,0 0,14 -6,0" fill="none" stroke="#C9A227" stroke-width="2"/>
+  </g>
+</svg>

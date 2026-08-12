@@ -1,0 +1,16 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a water tap with strong water flow">
+  <rect width="400" height="300" fill="#FBF7F0"/>
+  <circle cx="330" cy="55" r="24" fill="#E0C265"/>
+  <rect x="0" y="240" width="400" height="60" fill="#2F4F32" opacity="0.2"/>
+  <rect x="150" y="60" width="20" height="90" fill="#7B1113"/>
+  <rect x="130" y="60" width="60" height="18" fill="#7B1113"/>
+  <path d="M190,68 h40 a10,10 0 0 1 10,10 v6 a10,10 0 0 1 -10,10 h-40" fill="none" stroke="#7B1113" stroke-width="16"/>
+  <g fill="#E0C265">
+    <path d="M235,105 q10,25 0,45 q-10,-5 -10,-22 q0,-15 10,-23 Z"/>
+    <circle cx="215" cy="160" r="7"/>
+    <circle cx="255" cy="175" r="6"/>
+    <circle cx="235" cy="195" r="8"/>
+  </g>
+  <ellipse cx="235" cy="235" rx="60" ry="12" fill="#E0C265" opacity="0.5"/>
+  <path d="M180,235 q55,25 110,0" fill="none" stroke="#7B1113" stroke-width="3" opacity="0.5"/>
+</svg>

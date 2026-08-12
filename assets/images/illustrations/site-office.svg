@@ -1,0 +1,19 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of the site office bungalow">
+  <rect width="400" height="300" fill="#FBF7F0"/>
+  <circle cx="330" cy="55" r="24" fill="#E0C265"/>
+  <rect x="0" y="235" width="400" height="65" fill="#2F4F32" opacity="0.22"/>
+  <rect x="100" y="150" width="200" height="90" fill="#A32227"/>
+  <polygon points="85,150 200,105 315,150" fill="#B85C38"/>
+  <polygon points="85,150 200,105 315,150" fill="none" stroke="#7B1113" stroke-width="3"/>
+  <rect x="180" y="190" width="40" height="50" fill="#7B1113"/>
+  <g fill="#E0C265">
+    <rect x="120" y="175" width="30" height="30"/>
+    <rect x="250" y="175" width="30" height="30"/>
+  </g>
+  <rect x="90" y="238" width="220" height="10" fill="#7B1113" opacity="0.7"/>
+  <g stroke="#C9A227" stroke-width="4">
+    <line x1="115" y1="238" x2="115" y2="205"/>
+    <line x1="285" y1="238" x2="285" y2="205"/>
+  </g>
+  <path d="M160,300 Q200,260 240,300" fill="none" stroke="#B85C38" stroke-width="10" opacity="0.5"/>
+</svg>

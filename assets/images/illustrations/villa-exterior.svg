@@ -1,0 +1,30 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a duplex villa exterior">
+  <rect width="400" height="300" fill="#FBF7F0"/>
+  <circle cx="60" cy="55" r="26" fill="#E0C265"/>
+  <rect x="0" y="230" width="400" height="70" fill="#2F4F32" opacity="0.25"/>
+  <rect x="90" y="120" width="220" height="110" fill="#7B1113"/>
+  <polygon points="80,120 200,70 320,120" fill="#A32227"/>
+  <rect x="90" y="120" width="220" height="10" fill="#C9A227"/>
+  <g fill="#E0C265">
+    <rect x="115" y="150" width="34" height="34"/>
+    <rect x="183" y="150" width="34" height="34"/>
+    <rect x="251" y="150" width="34" height="34"/>
+  </g>
+  <g stroke="#7B1113" stroke-width="3">
+    <line x1="132" y1="150" x2="132" y2="184"/>
+    <line x1="115" y1="167" x2="149" y2="167"/>
+    <line x1="200" y1="150" x2="200" y2="184"/>
+    <line x1="183" y1="167" x2="217" y2="167"/>
+    <line x1="268" y1="150" x2="268" y2="184"/>
+    <line x1="251" y1="167" x2="285" y2="167"/>
+  </g>
+  <rect x="175" y="195" width="50" height="35" fill="#FBF7F0"/>
+  <rect x="175" y="195" width="50" height="35" fill="none" stroke="#7B1113" stroke-width="3"/>
+  <rect x="60" y="220" width="280" height="10" fill="#B85C38" opacity="0.6"/>
+  <g>
+    <rect x="330" y="190" width="9" height="40" fill="#B85C38"/>
+    <circle cx="335" cy="175" r="24" fill="#2F4F32"/>
+    <rect x="30" y="195" width="8" height="35" fill="#B85C38"/>
+    <circle cx="34" cy="182" r="20" fill="#2F4F32"/>
+  </g>
+</svg>
