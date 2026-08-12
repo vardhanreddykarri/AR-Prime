@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book A Site Visit | AR Prime City</title>
+<meta name="description" content="Book a site visit to AR Prime City on Ring Road, Vizianagaram. Call, WhatsApp, or fill in the form and our team will call you back.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+
+<header class="site-header" id="site-header"></header>
+
+<div class="page-header">
+  <div class="container">
+    <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
+    <p class="section-eyebrow">Book A Site Visit</p>
+    <h1>Come See It For Yourself</h1>
+    <p class="section-intro center">Slots available on weekends, when families actually visit. Fill in your details, call, or message us on WhatsApp &mdash; our team calls back within five minutes.</p>
+  </div>
+</div>
+
+<main>
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+      <form class="contact-form" id="contact-form" novalidate>
+        <!--
+          NOTE: No backend is wired up yet. Per the build spec, the recommended
+          path is a native form like this one submitting to Google Sheets via
+          Apps Script or Make.com (or Tally.so/Fillout if you'd rather not
+          build the Sheets automation). Avoid a raw Google Form embed — it
+          visibly cheapens a ₹1.45 Cr page. Also wire up Cal.com/Calendly if
+          you want direct visit-slot booking instead of a callback.
+        -->
+        <div class="form-row">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" required>
+          <span class="form-error" data-error-for="name"></span>
+        </div>
+        <div class="form-row">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" required>
+          <span class="form-error" data-error-for="phone"></span>
+        </div>
+        <div class="form-row">
+          <label for="visit-date">Preferred Visit Date</label>
+          <input type="date" id="visit-date" name="visit-date">
+        </div>
+        <div class="form-row">
+          <label for="source">How Did You Hear About Us?</label>
+          <select id="source" name="source">
+            <option value="">Select one</option>
+            <option value="social">Social Media</option>
+            <option value="referral">Friend / Family Referral</option>
+            <option value="signage">Site Signage / Hoarding</option>
+            <option value="search">Google Search</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Book Site Visit</button>
+        <p class="form-status" id="form-status" role="status"></p>
+      </form>
+
+      <div class="contact-info reveal">
+        <div class="info-card">
+          <h3>Call</h3>
+          <p><a data-tel-href href="#" id="contact-phone-link">+91 97052 13555</a></p>
+        </div>
+        <div class="info-card">
+          <h3>WhatsApp</h3>
+          <p><a data-whatsapp-href href="#" target="_blank" rel="noopener">Message us instantly</a></p>
+        </div>
+        <div class="info-card">
+          <h3>Sales / Site Office</h3>
+          <p>AR Prime City, Ring Road,<br>Vizianagaram, Andhra Pradesh</p>
+        </div>
+        <div class="info-card">
+          <h3>Visit Hours</h3>
+          <p>Weekends recommended &mdash; family visiting hours</p>
+        </div>
+        <a data-brochure-href href="#" class="btn btn-outline btn-full" download>Download Brochure</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="location-map reveal" style="max-width:900px; margin:0 auto; min-height:340px;">
+      <iframe title="AR Prime City site office map" src="https://maps.google.com/maps?q=Vizianagaram%2C%20Andhra%20Pradesh&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+<div class="mobile-cta-bar" id="mobile-cta-bar"></div>
+<div id="float-buttons"></div>
+
+<script src="js/partials.js"></script>
+<script>
+  document.addEventListener('partials:ready', function () {
+    var link = document.getElementById('contact-phone-link');
+    if (link) link.textContent = window.SITE.phoneDisplay;
+  });
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>
