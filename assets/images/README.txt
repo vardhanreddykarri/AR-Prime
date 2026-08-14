@@ -20,8 +20,15 @@ gallery-item) so sizing and hover effects still work.
 RECOMMENDED FILE SIZES
 - Hero backgrounds / video posters: 1920x1080 or larger, landscape, under ~300KB (WebP preferred)
 - Gallery / amenity / villa tiles: at least 1200x900, ~4:3 ratio
-- Founder portrait: 800x1000 portrait (3:4 ratio) — must be reshot on site per the spec, not the studio red-gradient cut-out
 - Master plan background: redraw JAMMU2.pdf as a clean SVG (see master-plan.html dev note) rather than embedding the CAD file directly
+
+FOUNDER PORTRAIT — ACTION NEEDED
+index.html and about.html both already reference:
+  assets/images/founder-portrait.jpg
+Save the founder's photo into this folder with exactly that filename and it
+will appear on both pages automatically — no code changes needed. Recommended
+around 1200x1600 (3:4 portrait ratio) or larger; the CSS crops/fits it
+automatically at any size.
 
 FIX BEFORE ANY VIDEO ASSET GOES LIVE
 Reel 2's on-screen title card currently reads "VIJAYANAGARAM" — it must read
