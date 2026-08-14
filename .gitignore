@@ -1,0 +1,3 @@
+# Full-resolution source photos kept locally only — the web-sized versions
+# actually used by the site (e.g. founder-portrait.jpg) are tracked normally.
+assets/images/*-original.*
