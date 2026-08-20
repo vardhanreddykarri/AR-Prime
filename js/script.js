@@ -94,8 +94,20 @@
       var item = galleryItems[currentIndex];
       lightboxCaption.textContent = item.dataset.caption || 'Image';
       if (lightboxContent) {
+        var itemImg = item.querySelector('img');
+        var lightboxImg = document.getElementById('lightbox-img');
         var pbClass = Array.prototype.find.call(item.classList, function (c) { return c.indexOf('pb-') === 0; });
-        lightboxContent.className = 'lightbox-content placeholder-block' + (pbClass ? ' ' + pbClass : '');
+        lightboxContent.className = 'lightbox-content placeholder-block' + (pbClass && !itemImg ? ' ' + pbClass : '');
+        if (lightboxImg) {
+          if (itemImg) {
+            lightboxImg.src = itemImg.getAttribute('src');
+            lightboxImg.alt = itemImg.getAttribute('alt') || '';
+            lightboxImg.style.display = 'block';
+          } else {
+            lightboxImg.style.display = 'none';
+            lightboxImg.removeAttribute('src');
+          }
+        }
       }
     }
     function openLightbox(index) {

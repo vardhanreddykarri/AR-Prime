@@ -12,7 +12,9 @@
     phoneTel: 'tel:+919705213555',
     whatsappUrl: 'https://wa.me/919705213555?text=' + encodeURIComponent("Hi, I'm interested in AR Prime City villas"),
     brochurePath: 'brochure/AR-Prime-City-Brochure.pdf',
-    email: 'sales@arprimecity.com'
+    email: 'sales@arprimecity.com',
+    address: '100 Ft Ring Road, opp. Varun Motors, Shirdi Sai Nagar, Vizianagaram, Andhra Pradesh 535002',
+    mapsUrl: 'https://maps.app.goo.gl/NzHhYAjCpSfWXMPW6'
   };
 
   var NAV_ITEMS = [
@@ -70,7 +72,7 @@
         '<div class="footer-contact">' +
           '<p><a href="' + window.SITE.phoneTel + '">' + window.SITE.phoneDisplay + '</a></p>' +
           '<p><a href="mailto:' + window.SITE.email + '">' + window.SITE.email + '</a></p>' +
-          '<p>Ring Road, Vizianagaram, Andhra Pradesh</p>' +
+          '<p><a href="' + window.SITE.mapsUrl + '" target="_blank" rel="noopener">' + window.SITE.address + '</a></p>' +
         '</div>' +
       '</div>' +
       '<div class="footer-bottom"><p>&copy; <span id="year"></span> AR Prime City. All rights reserved.</p></div>'
@@ -126,6 +128,9 @@
     });
     document.querySelectorAll('[data-brochure-href]').forEach(function (el) {
       el.setAttribute('href', window.SITE.brochurePath);
+    });
+    document.querySelectorAll('[data-maps-href]').forEach(function (el) {
+      el.setAttribute('href', window.SITE.mapsUrl);
     });
 
     document.dispatchEvent(new CustomEvent('partials:ready'));
